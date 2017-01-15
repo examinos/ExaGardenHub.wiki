@@ -1,1 +1,1 @@
-Welcome to the ExaGardenHub wiki!
+[ExaminosGarden block schema](files/Examinos_Garden_Block_Schema_1_0_full.pdf "Examinos_Garden_Block_Schema_1_0_full.pdf")
